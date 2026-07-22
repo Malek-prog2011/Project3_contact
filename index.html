@@ -1,0 +1,135 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <style>
+    /* Reset & base styling */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+        background-color: #0f172a;
+        color: #f8fafc;
+    }
+
+    /* Main Header Layout */
+    .site-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1.25rem 2.5rem;
+        background: rgba(15, 23, 42, 0.85);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+
+    /* Header Title / Logo */
+    .header-title {
+        font-size: 1.75rem;
+        font-weight: 800;
+        letter-spacing: -0.5px;
+        background: linear-gradient(135deg, #38bdf8, #818cf8);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        cursor: pointer;
+    }
+
+    /* Navigation Container */
+    .nav-links {
+        display: flex;
+        gap: 1rem;
+        align-items: center;
+        list-style: none;
+    }
+
+    /* Standard Button Link */
+    .nav-btn {
+        text-decoration: none;
+        color: #e2e8f0;
+        font-weight: 600;
+        font-size: 0.95rem;
+        padding: 0.6rem 1.2rem;
+        border-radius: 8px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        background: rgba(255, 255, 255, 0.05);
+        transition: all 0.25s ease-in-out;
+    }
+
+    .nav-btn:hover {
+        color: #ffffff;
+        background: rgba(255, 255, 255, 0.15);
+        border-color: rgba(255, 255, 255, 0.3);
+        transform: translateY(-2px);
+    }
+
+    /* Call to Action (Primary) Button */
+    .nav-btn.primary {
+        background: linear-gradient(135deg, #6366f1, #a855f7);
+        border: none;
+        color: #ffffff;
+        box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+    }
+
+    .nav-btn.primary:hover {
+        box-shadow: 0 6px 20px rgba(99, 102, 241, 0.5);
+        transform: translateY(-2px);
+    }
+
+    /* Simple responsiveness for small screens */
+    @media (max-width: 600px) {
+        .site-header {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1rem;
+        }
+        
+        .nav-links {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        }
+    }
+    </style>
+    </head>
+    <body>
+
+    <header class="site-header">
+    <h1 class="header-title">Home</h1>
+    <nav>
+        <ul class="nav-links">
+        <li><a href="index.html" class="nav-btn">Home</a></li>
+        <li><a href="features.html" class="nav-btn">Features</a></li>
+        <li><a href="about.html" class="nav-btn">About</a></li>
+        <li><a href="contact.html" class="nav-btn primary">Get Started</a></li>
+        </ul>
+    </nav>
+    </header>
+    <article>
+        <div>
+            <p>
+                Welcome,<br>
+                This is my website a normal site
+                created using HTML and CSS only
+                ,this website is giving you an easy way to 
+                contact with me you can contact me by clicking 
+                on the Get started > Contact or easily click
+                <a href="contact.html">HERE</a>.
+                You also can visit a story on browsers I wrote called
+                <strong>The Golden Key</strong> through
+                <a href="https://malek-prog2011.github.io/The_Golden_Key/" target="_blank">STORY</a>.
+                Finally thank you for trying my website soon I will add 
+                my portofolio page.
+            </p>
+        </div>
+    </article>
+    </body>
+    </html>
